@@ -26,4 +26,4 @@ Currently completing a degree in Computer Engineering with a specialisation in A
 
 ## Contact
 
-[Portfolio](https://marcoslinares.dev) · [LinkedIn](TU_LINKEDIN) · Madrid, Spain
+[Portfolio](https://marcoslinares.dev) · [LinkedIn](www.linkedin.com/in/marcos-linares-info-ing) · Madrid, Spain
