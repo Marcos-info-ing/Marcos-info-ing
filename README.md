@@ -49,8 +49,20 @@ Computer Engineering — Artificial Intelligence focus (2022–2027, expected)
 
 **OpenAI Academy**
 
-- [Design and Build Agentic Systems](https://oaiacademy.credential.net/92d095f5-ac25-4f43-80b2-afdb1a68d745)
-- [Build with Retrieval-Augmented Generation](https://oaiacademy.credential.net/87f580ba-eb6e-4f9b-9d75-fec40aafae47)
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://oaiacademy.credential.net/92d095f5-ac25-4f43-80b2-afdb1a68d745"><img src="./OpenAI_Agentic_Systems.png" width="100" alt="OpenAI Academy — Build Agentic Systems"></a><br>
+      <strong>Design and Build Agentic Systems</strong><br>
+      <a href="https://oaiacademy.credential.net/92d095f5-ac25-4f43-80b2-afdb1a68d745">Verify credential</a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://oaiacademy.credential.net/87f580ba-eb6e-4f9b-9d75-fec40aafae47"><img src="./OpenAI_RAG.png" width="100" alt="OpenAI Academy — Build with RAG"></a><br>
+      <strong>Build with Retrieval-Augmented Generation</strong><br>
+      <a href="https://oaiacademy.credential.net/87f580ba-eb6e-4f9b-9d75-fec40aafae47">Verify credential</a>
+    </td>
+  </tr>
+</table>
 
 **DeepLearning.AI & Stanford Online**
 
