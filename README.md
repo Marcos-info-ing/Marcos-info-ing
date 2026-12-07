@@ -1,29 +1,61 @@
-# Marcos Linares
 
-### AI Engineer focused on Applied AI, Automation and Backend Systems
+# Marcos Linares Sánchez
 
-I build end-to-end AI solutions that turn real business problems into reliable and practical software.
+### AI Engineer | Automation & Product | AI-First Development
 
-My work focuses on **LLM-powered applications, AI agents, intelligent document processing, API integrations and workflow automation**.
+I build AI-powered applications and automation solutions to solve real business problems.
 
-## What I build
+My approach combines artificial intelligence, software engineering and product thinking, using an AI-First methodology throughout the development lifecycle.
 
-- LLM-powered applications with structured outputs and validation
-- AI agents for real operational workflows
-- Intelligent document processing and data extraction systems
-- Backend services and REST APIs with Python and FastAPI
-- Business automation and third-party integrations
+## Professional experience
 
-## Technical focus
+- **Aitana-Opentix** — AI Engineering Intern
+- **NTT DATA** — Automation & Data Intern
 
-`Python` · `FastAPI` · `LLMs` · `AI Agents` · `REST APIs` · `SQL` · `SQLAlchemy` · `JavaScript` · `Docker`
+## Areas of focus
 
-## Background
+- AI agents and agentic systems
+- Retrieval-Augmented Generation (RAG)
+- Intelligent Document Processing (Document AI)
+- Business process automation
+- AI-powered product development
+- LLM evaluation and system integration
 
-I have developed AI and software solutions through corporate experience, independent projects and work for real clients.
+## Featured projects
 
-Currently completing a degree in Computer Engineering with a specialisation in Artificial Intelligence.
+| Project | Description |
+|---|---|
+| [Developer Knowledge RAG](https://github.com/Marcos-info-ing/developer-knowledge-rag) | RAG system with vector retrieval, grounded generation, evaluation and observability. |
+| [AI Invoice Extractor](https://github.com/Marcos-info-ing/ai-invoice-extractor) | Multimodal document processing solution developed for a real client. |
+| [Workforce Planner](https://github.com/Marcos-info-ing/workforce-planner) | Full-stack application for workforce planning and business process automation. |
+| [Dental Appointment AI Agent](https://github.com/Marcos-info-ing/dental-appointment-ai-agent) | Personal project exploring conversational agents and deterministic business rules. |
+| [LaLiga Match Predictor](https://github.com/Marcos-info-ing/laliga-match-predictor) | Machine learning project focused on probabilistic prediction and temporal validation. |
+
+## Technical stack
+
+**AI & Automation**
+
+`Codex` · `LLMs` · `AI Agents` · `RAG` · `MCP` · `OpenAI Responses API` · `OpenAI Agents SDK` · `Qdrant` · `Promptfoo` · `Power Automate`
+
+**Software & Data**
+
+`Python` · `JavaScript` · `TypeScript` · `React` · `FastAPI` · `SQL` · `REST APIs` · `Git` · `GitHub Actions` · `Docker` · `PySpark` · `AWS`
+
+## Education & Credentials
+
+**Universidad Camilo José Cela**
+
+Computer Engineering — Artificial Intelligence focus (2022–2027, expected)
+
+**OpenAI Academy**
+
+- [Design and Build Agentic Systems](https://oaiacademy.credential.net/92d095f5-ac25-4f43-80b2-afdb1a68d745)
+- [Build with Retrieval-Augmented Generation](https://oaiacademy.credential.net/87f580ba-eb6e-4f9b-9d75-fec40aafae47)
+
+**DeepLearning.AI & Stanford Online**
+
+- [Machine Learning Specialization — Andrew Ng](https://coursera.org/verify/specialization/CQSLYLY0MHKG)
 
 ## Contact
 
-[Portfolio](https://marcoslinares.dev) · [LinkedIn](www.linkedin.com/in/marcos-linares-info-ing) · Madrid, Spain
+Madrid, Spain · [LinkedIn](https://www.linkedin.com/in/marcos-linares-info-ing) · [Email](mailto:marcos.info.ing@gmail.com)
